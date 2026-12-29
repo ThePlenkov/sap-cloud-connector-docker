@@ -1,4 +1,4 @@
-FROM oraclelinux:8
+FROM oraclelinux:10
 
 ARG JVM_VERSION=8.1.075
 ARG JVM_FILENAME=/tmp/jvm.rpm
